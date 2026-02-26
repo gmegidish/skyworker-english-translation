@@ -1,0 +1,208 @@
+
+
+  In this file you will learn what  hardware requirements  "Skyworker" has
+  for your PC, how to properly install the game, how to set up your sound
+  card for "Skyworker", and what to do if you run into problems.
+
+  You can simply scroll through this file using the "cursor keys". Press
+  the "ESC" key to exit this file.
+
+  If you can't remember everything you read here, you can also print this
+  file  by switching to  your "Skyworker" diskette 1  (A: or B:) and
+  entering the command "PRINT SKY.TXT". When prompted with "Name of output
+  device [PRN]:", simply confirm by pressing the Enter key.
+
+  If that doesn't work, you can also copy this file directly to the
+  printer port (usually LPT1:).
+
+  To do this, simply enter the command "COPY SKY.TXT LPT1:" at the
+  MS-DOS command prompt and confirm with the Enter key.
+
+
+
+  1. What are the hardware requirements?
+
+     To play  "Skyworker", you need  at least an  IBM-PC 80286 with  1 MB
+     RAM or a compatible PC, a VGA graphics card with at least 512 KB RAM,
+     and a mouse.
+
+     Since the game must be installed on your hard drive, you need approx.
+     3 MB of free hard disk space.
+
+     "Skyworker" can be played with MS-DOS version 3.3 or higher and
+     approx. 470 KB of free DOS memory.
+
+     If you also want to enjoy high-quality synthesizer sounds, you need
+     an Adlib or Sound Blaster card, or a compatible sound card.
+
+
+  2. How do I install the game on the hard drive?
+
+     To copy the game to your hard drive, insert "Skyworker" diskette 1
+     into the 3.5" floppy drive and activate it by typing A: (or B:).
+
+     Then type INSTALL. The installation program will now start.
+
+     The first input screen will appear. In this screen you can change the
+     target drive and target path for the installation. However, we
+     recommend that you keep the default settings in any case.
+
+     This input screen has two entry fields. You can select the target
+     drive simply by pressing the correct letter (e.g. "D").
+
+     If you want to change the target path, you must first press the
+     "TAB" key. You will then see the blinking cursor at the end of the
+     preset path ("\BMWI\SKY"). You can now use the Backspace key to
+     delete the default setting and enter a new target path.
+
+     When you have finished all entries, simply press the Enter key once.
+
+     You will now be asked whether all entries are correct. Simply confirm
+     this with the Enter key (corresponds to "Yes").
+
+
+  3. How do I configure my sound card?
+
+     "Skyworker" supports Adlib, Sound Blaster, and compatible sound
+     cards.
+
+     When you start the game for the first time, the sound card
+     configuration program will start automatically.
+
+     There you can simply select your sound card by pressing the number
+     that corresponds to your sound card. If you need further help with
+     sound card settings, you can display a small online help by pressing
+     the "H" key.
+
+     If you don't own a sound card or you're not sure which sound card
+     you have, select "8" ("No sound card") to be safe.
+
+     Then you just need to exit the configuration by pressing "X" and
+     answer the question "Save configuration (y/n)?" with "J" for "Yes"
+     when exiting.
+
+
+  4. How do I find and start the game?
+
+     After restarting your PC, you will find "Skyworker" in the directory
+     where you installed it.
+
+     If you didn't change the target drive or target path during
+     installation, the game is located in the "\BMWI\SKY" directory.
+
+     To start the game, you must first switch to the correct directory by
+     typing "CD \BMWI\SKY" (or the directory you chose) and pressing
+     Enter. Then simply type "SKY" to start the game.
+
+
+  5. I have an Adlib or Sound Blaster card, but the sound doesn't work.
+     What should I do?
+
+     If you have a Sound Blaster card, you may have selected the wrong
+     version of your sound card in the sound card configuration program.
+     To change your configuration again, follow the instructions in
+     section 6.
+
+     If that doesn't work either, set "No sound card" in the sound card
+     configuration program.
+
+     Alternatively, you can of course also call the hotline. The phone
+     number is 0234-684488.
+
+
+  6. I have a new sound card. What do I need to do?
+
+     "Skyworker" supports all sound cards that are compatible with the
+     Adlib or Sound Blaster standard. Other sound cards are not supported.
+
+     To set up your new sound card for "Skyworker", first go to the
+     directory where you installed "Skyworker" (if you didn't change the
+     default settings, this is "\BMWI\SKY").
+
+     Here, enter the command "PSMCFG4" at the command prompt. This will
+     take you to the sound card configuration program, which you already
+     know from the initial installation.
+
+     Simply select the number that corresponds to your sound card. If you
+     need further help with sound card settings, you can display a small
+     online help by pressing the "H" key.
+
+     If you don't own a sound card or you're not sure which sound card
+     you have, select "8" ("No sound card") to be safe.
+
+     Then you just need to exit the configuration by pressing "X" and
+     answer the question "Save configuration (y/n)?" with "J" for "Yes"
+     when exiting.
+
+     If that still doesn't work, simply call the hotline. The phone
+     number is 0234-684488.
+
+
+  7. I want to play the game using the keyboard. Why doesn't that work?
+
+     "Skyworker" is a so-called "adventure" or "movie game". Games of
+     this type are always controlled with the mouse, as it is nearly
+     impossible to map the many functions of the game to keyboard keys.
+
+     So if you don't own a mouse, you should get one as soon as possible.
+     Mice are available today for under 30 DM at any computer shop.
+
+
+  8. I want to play the game with the mouse, but it doesn't work.
+     What can I do?
+
+     Your mouse driver is probably not installed yet. The mouse driver is
+     a small program that controls the communication between your PC and
+     your mouse.
+
+     To install the mouse driver, simply run it once before starting
+     "Skyworker". It makes sense to add this call to your startup file
+     ("AUTOEXEC.BAT"). You can find out how to do this in the manual for
+     your mouse or in the MS-DOS user manual.
+
+     The second possibility is that the connection cable of your mouse has
+     come slightly loose. Check all cable connections between the mouse
+     and PC just to be safe.
+
+     The third possibility is that you have a mouse driver that is not
+     compatible with the mouse standard. In this case, it makes sense to
+     call the hotline, which may be able to help you. The hotline phone
+     number is 0234-684488.
+
+
+  9. I don't have enough space on my hard drive. What can I do?
+
+     "Skyworker" needs about 3 MB of free space on your hard drive. If
+     the installation program tells you that you no longer have enough
+     free space, you need to delete some files you no longer need from
+     your hard drive or back them up to another medium (e.g. diskette).
+
+     You can find out how to do this in your MS-DOS user manual.
+     Unfortunately, the hotline cannot help with this either.
+
+
+ 10. I'm stuck in the game. Who can help me?
+
+     If you're having trouble getting past a certain point in the game,
+     first check under the "Help" option in the game. There you will find
+     some important tips that will make playing "Skyworker" a bit easier.
+
+     If you still can't progress, simply call the hotline. The hotline
+     phone number is 0234-684488. Keep in mind, however, that you may
+     receive information there that could spoil the fun of the game.
+
+
+ 11. "Skyworker" tells me at startup that I don't have enough free
+     working memory. What can I do?
+
+     The game "Skyworker" was programmed to use as little free working
+     memory as possible (approx. 470 KB). If you still get this error
+     message, then your system is not optimally configured.
+
+     We recommend looking up "System/Memory Optimization" in the MS-DOS
+     user manual. There you will find some valuable tips on how to best
+     save memory.
+
+     If that doesn't help either, you should ask a friend who is familiar
+     with editing the "CONFIG.SYS" and "AUTOEXEC.BAT" files and has some
+     experience with the MS-DOS operating system.
